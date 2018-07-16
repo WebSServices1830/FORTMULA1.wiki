@@ -1,7 +1,7 @@
-Welcome to the FORTMULA1 wiki!
+<h1>Welcome to the FORTMULA1 wiki!</h1>
 
-<h1>Grupo: Epic Services/h1>
-<h4>FORTMULA1</h4>
+<h2>Grupo: Epic Services</h2>
+<h3>FORTMULA1</h3>
 
 <table style="width:100%">
   <tr>
@@ -12,30 +12,44 @@ Welcome to the FORTMULA1 wiki!
   <tr>
     <td> <a href=""><img src="" alt="" border="0"></a> </td>
     <td>María Camila Beltrán</td>
-    <td>Estudiante de ingeniería de sistemas de 9 semestre.  <br>
+    <td>
+     <ul> 
+      <li> Ingeniería de Sistemas </li>
+      <li> Semestre: 9 </li>
+     </ul>
     </td>  
   </tr>
 
   <tr>
     <td> <a href=""><img src="" alt="" border="0"></a> </td>
     <td> José Domínguez</td>
-    <td> Estudiante de ingeniería de sistemas de 10o semestre. <br>
-
+    <td> 
+     <ul> 
+      <li> Ingeniería de Sistemas </li>
+      <li> Semestre: 10 </li>
+     </ul>
    </td> 
   </tr>
 
   <tr>
     <td> <a href=""><img src="" alt="" border="0"></a> </td>
     <td> Juan Pablo Rodriguez</td>
-    <td> Estudiante de ingeniería de sistemas de 10o semestre. <br>
-
+    <td> 
+     <ul> 
+      <li> Ingeniería de Sistemas </li>
+      <li> Semestre: 9 </li>
+     </ul>
    </td> 
   </tr>
 
   <tr>
     <td> <a href=""><img src="" alt="" border="0"></a> </td>
     <td> María Camila Vanegas </td>
-    <td> Estudiante de ingeniería de sistemas de 10o semestre. <br>
+    <td> 
+     <ul> 
+      <li> Ingeniería de Sistemas </li>
+      <li> Semestre: 10 </li>
+     </ul>
 
    </td> 
   </tr>
@@ -43,8 +57,11 @@ Welcome to the FORTMULA1 wiki!
   <tr>
     <td> <a href=""><img src="" alt="" border="0"></a> </td>
     <td> María Camila Villarreal </td>
-    <td> Estudiante de ingeniería de sistemas de 9o semestre. <br>
-
+    <td>
+     <ul> 
+      <li> Ingeniería de Sistemas </li>
+      <li> Semestre: 9 </li>
+     </ul>
    </td> 
   </tr>
 
