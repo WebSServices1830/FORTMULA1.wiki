@@ -21,7 +21,7 @@
   </tr>
 
   <tr>
-    <td> <a href=""><img src="" alt="" border="0"></a> </td>
+    <td> <a href=""><img src="https://www.facebook.com/photo.php?fbid=10200698695026358&set=a.1169969505998.21866.1730811958&type=3&theater" alt="" border="0" height="100px"></a> </td>
     <td> José Domínguez</td>
     <td> 
      <ul> 
@@ -55,7 +55,7 @@
   </tr>
 
   <tr>
-    <td> <a href=""><img src="" alt="" border="0"></a> </td>
+    <td> <a href=""><img src="https://scontent.fbog2-2.fna.fbcdn.net/v/t1.0-9/16299484_10210901681831898_5450819988125119181_n.jpg?_nc_cat=0&oh=dc7e080c24896d00d49419480948f6a1&oe=5C134050" alt="" border="0" height="100px"></a> </td>
     <td> María Camila Villarreal </td>
     <td>
      <ul> 
