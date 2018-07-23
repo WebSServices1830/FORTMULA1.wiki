@@ -21,7 +21,7 @@
   </tr>
 
   <tr>
-    <td> <a href=""><img src="https://www.facebook.com/photo.php?fbid=10200698695026358&set=a.1169969505998.21866.1730811958&type=3&theater" alt="" border="0" height="100px"></a> </td>
+    <td> <a href=""><img src="https://scontent.fbog2-2.fna.fbcdn.net/v/t1.0-9/12075048_10200698695026358_1334531040954139840_n.jpg?_nc_cat=0&oh=b9a122e65dbaf70a6eddbcbede9533f9&oe=5BD66242" alt="" border="0" height="100px"></a> </td>
     <td> José Domínguez</td>
     <td> 
      <ul> 
