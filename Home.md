@@ -43,7 +43,7 @@
   </tr>
 
   <tr>
-    <td> <a href=""><img src="" alt="" border="0"></a> </td>
+    <td> <a href=""><img src="https://scontent.fbog2-2.fna.fbcdn.net/v/t1.0-9/34962984_10216706261511209_936344179523452928_n.jpg?_nc_cat=0&oh=bf9304f789db58472539374fab189598&oe=5BCA7047" alt="" border="0" height="100px"></a> </td>
     <td> María Camila Vanegas </td>
     <td> 
      <ul> 
