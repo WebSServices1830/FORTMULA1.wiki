@@ -10,7 +10,8 @@
     <th>Experiencias</th> 
   </tr>
   <tr>
-    <td> <a href=""><img src="https://scontent.fbog2-2.fna.fbcdn.net/v/t1.0-9/24909968_1583536201681967_5208804959586330346_n.jpg?_nc_cat=0&oh=ed3ec2be6ab9e855451b03fa8a2d212f&oe=5BC8C89E" alt="" border="0" height="100px" class="center" align="middle"></a> </td>
+    <td> <img src="https://scontent.fbog2-2.fna.fbcdn.net/v/t1.0-9/24909968_1583536201681967_5208804959586330346_n.jpg?_nc_cat=0&oh=ed3ec2be6ab9e855451b03fa8a2d212f&oe=5BC8C89E" alt="" border="0" height="100px" align="middle"> 
+   </td>
     <td>María Camila Beltrán</td>
     <td>
      <ul> 
