@@ -38,7 +38,7 @@
     <td> 
      <ul> 
       <li> Ingeniería de Sistemas </li>
-      <li> Semestre: 9 </li>
+      <li> Semestre: 10 </li>
      </ul>
    </td> 
   </tr>
