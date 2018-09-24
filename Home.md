@@ -33,7 +33,7 @@
   </tr>
 
   <tr>
-    <td> <a href=""><img src="https://scontent-mia3-2.xx.fbcdn.net/v/t1.0-9/1384300_10151904576611132_113534267_n.jpg?_nc_cat=102&oh=f909851418d3866c922021d762da8946&oe=5C190CAB" alt="" border="0"></a> </td>
+    <td> <a href=""><img src="https://scontent-mia3-2.xx.fbcdn.net/v/t1.0-9/1384300_10151904576611132_113534267_n.jpg?_nc_cat=102&oh=f909851418d3866c922021d762da8946&oe=5C190CAB" alt="" border="0" height="100px"></a> </td>
     <td> Juan Pablo Rodriguez</td>
     <td> 
      <ul> 
