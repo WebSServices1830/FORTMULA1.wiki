@@ -2,7 +2,7 @@ Sección de Entregables
 
 # 1. Diagrama de Casos de Uso
 
-![](https://github.com/WebSServices1830/FORTMULA1/blob/master/Entregables/Diagrama Casos de Uso.jpg)
+![](https://github.com/WebSServices1830/FORTMULA1/blob/master/Entregables/Diagrama%20Casos%20de%20Uso.jpg)
 
 # 2. Diagrama de Clases
 
@@ -14,4 +14,4 @@ Sección de Entregables
 
 # 3. Arbol de URIs
 
-![](https://github.com/WebSServices1830/FORTMULA1/blob/master/Entregables/ArbolURIS.jpg)
+![](https://github.com/WebSServices1830/FORTMULA1/blob/master/Entregables/ArbolURIS.png)
