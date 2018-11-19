@@ -12,6 +12,6 @@ Sección de Entregables
 
 ![](https://github.com/WebSServices1830/FORTMULA1/blob/master/Entregables/DiagramaDeComponentes.jpg)
 
-# 3. Arbol de URIs
+# 4. Arbol de URIs
 
 ![](https://github.com/WebSServices1830/FORTMULA1/blob/master/Entregables/ArbolURIS.png)
